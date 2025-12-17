@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Get Project Setup Information
+- [x] Scaffold the Project
+- [x] Customize the Project
+- [x] Install Required Extensions (None needed)
+- [x] Compile the Project
+- [x] Create and Run Task
+- [x] Launch the Project (Dev server running on port 3001)
+- [x] Ensure Documentation is Complete
